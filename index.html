@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MecániGO | Auxilio Vial y Mecánicos a Domicilio</title>
+    <meta name="description" content="Conecta con mecánicos certificados cerca de tu ubicación en minutos. Auxilio vial rápido, seguro y confiable.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased">
+
+    <!-- Navbar -->
+    <header class="fixed w-full top-0 z-50 bg-slate-950/90 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2 text-2xl font-extrabold tracking-tight text-white">
+                <span class="bg-amber-500 text-slate-950 px-2 py-0.5 rounded-lg"><i class="fa-solid fa-wrench"></i></span>
+                Mecáni<span class="text-amber-500">GO</span>
+            </a>
+            <nav class="hidden md:flex gap-8 text-sm font-medium text-slate-300">
+                <a href="#como-funciona" class="hover:text-amber-400 transition">Cómo funciona</a>
+                <a href="#servicios" class="hover:text-amber-400 transition">Servicios</a>
+                <a href="#mecanicos" class="hover:text-amber-400 transition">Soy Mecánico</a>
+            </nav>
+            <a href="#descargar" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm px-4 py-2 rounded-full transition">
+                Descargar App
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto text-center">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-semibold mb-6">
+            <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
+            Asistencia vial en tiempo real
+        </div>
+        <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight">
+            ¿Te quedaste varado? <br>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-orange-500">
+                Un mecánico va en camino.
+            </span>
+        </h1>
+        <p class="max-w-2xl mx-auto text-lg text-slate-400 mb-10">
+            MecániGO te conecta al instante con talleres y mecánicos verificados cerca de tu ubicación. Sin llamadas eternas ni tarifas sorpresa.
+        </p>
+        <div id="descargar" class="flex flex-col sm:flex-row justify-center gap-4">
+            <a href="#" class="flex items-center justify-center gap-3 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-8 py-4 rounded-xl text-lg transition shadow-lg shadow-amber-500/20">
+                <i class="fa-brands fa-google-play text-2xl"></i>
+                <div class="text-left">
+                    <div class="text-[10px] uppercase tracking-wider leading-none">Disponible en</div>
+                    <div class="leading-tight">Google Play</div>
+                </div>
+            </a>
+            <a href="#mecanicos" class="flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 text-white font-semibold px-8 py-4 rounded-xl text-lg border border-slate-700 transition">
+                <i class="fa-solid fa-toolbox text-amber-400"></i>
+                Únete como Mecánico
+            </a>
+        </div>
+    </section>
+
+    <!-- Cómo Funciona -->
+    <section id="como-funciona" class="py-20 bg-slate-900/50 border-y border-slate-800/80 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-white mb-4">Auxilio en 3 simples pasos</h2>
+                <p class="text-slate-400">Diseñado para sacarte del apuro de forma rápida y transparente.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800">
+                    <div class="w-12 h-12 bg-amber-500/10 text-amber-400 rounded-xl flex items-center justify-center text-xl font-bold mb-6">1</div>
+                    <h3 class="text-xl font-bold text-white mb-3">Comparte tu ubicación</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Abre la app, selecciona la falla de tu auto y confirma tu punto exacto en el mapa.</p>
+                </div>
+                <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800">
+                    <div class="w-12 h-12 bg-amber-500/10 text-amber-400 rounded-xl flex items-center justify-center text-xl font-bold mb-6">2</div>
+                    <h3 class="text-xl font-bold text-white mb-3">Recibe asistencia</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Un mecánico cercano acepta tu solicitud. Sigue su trayecto en tiempo real hasta donde estás.</p>
+                </div>
+                <div class="bg-slate-900 p-8 rounded-2xl border border-slate-800">
+                    <div class="w-12 h-12 bg-amber-500/10 text-amber-400 rounded-xl flex items-center justify-center text-xl font-bold mb-6">3</div>
+                    <h3 class="text-xl font-bold text-white mb-3">Vuelve al camino</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">Soluciona el problema en el sitio o coordina el traslado seguro a taller y califica el servicio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="py-20 px-4 max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-white mb-4">¿En qué te podemos ayudar?</h2>
+            <p class="text-slate-400">Cobertura para las emergencias más comunes en ciudad y carretera.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-amber-500/50 transition">
+                <i class="fa-solid fa-car-battery text-3xl text-amber-400 mb-4"></i>
+                <h3 class="font-bold text-white mb-2">Paso de corriente</h3>
+                <p class="text-slate-400 text-sm">Arranque rápido y diagnóstico de batería o alternador.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-amber-500/50 transition">
+                <i class="fa-solid fa-circle-dot text-3xl text-amber-400 mb-4"></i>
+                <h3 class="font-bold text-white mb-2">Cambio de llanta</h3>
+                <p class="text-slate-400 text-sm">Instalación de refacción o auxilio por ponchadura.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-amber-500/50 transition">
+                <i class="fa-solid fa-engine text-3xl text-amber-400 mb-4"></i>
+                <h3 class="font-bold text-white mb-2">Mecánica general</h3>
+                <p class="text-slate-400 text-sm">Revisión de fallas de encendido, calentamiento y frenos.</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-amber-500/50 transition">
+                <i class="fa-solid fa-truck-pickup text-3xl text-amber-400 mb-4"></i>
+                <h3 class="font-bold text-white mb-2">Servicio de grúa</h3>
+                <p class="text-slate-400 text-sm">Traslado seguro cuando la reparación requiere taller.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Mecánicos -->
+    <section id="mecanicos" class="py-20 px-4">
+        <div class="max-w-5xl mx-auto bg-gradient-to-br from-slate-900 to-slate-800 border border-slate-700 rounded-3xl p-8 sm:p-12 flex flex-col md:flex-row items-center justify-between gap-8">
+            <div class="max-w-xl">
+                <span class="text-amber-400 font-bold text-sm uppercase tracking-wider">Para profesionales</span>
+                <h2 class="text-3xl font-bold text-white mt-2 mb-4">¿Tienes taller o eres mecánico independiente?</h2>
+                <p class="text-slate-300 mb-6">Aumenta tus ingresos recibiendo solicitudes de clientes cerca de tu zona. Tú decides cuándo conectarte y qué servicios atender.</p>
+                <ul class="space-y-2 text-sm text-slate-300 mb-6">
+                    <li><i class="fa-solid fa-check text-amber-400 mr-2"></i> Sin costos fijos mensuales</li>
+                    <li><i class="fa-solid fa-check text-amber-400 mr-2"></i> Clientes geolocalizados en tiempo real</li>
+                    <li><i class="fa-solid fa-check text-amber-400 mr-2"></i> Construye tu reputación con reseñas verificadas</li>
+                </ul>
+            </div>
+            <div class="w-full md:w-auto flex flex-col gap-3">
+                <a href="mailto:contacto@mecanicogo.com" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-8 py-4 rounded-xl text-center transition">
+                    Registrarme como Mecánico
+                </a>
+                <span class="text-xs text-center text-slate-400">Escríbenos a contacto@mecanicogo.com</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800 py-12 px-4 text-sm text-slate-400">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-2 font-bold text-white text-lg">
+                <span class="text-amber-500"><i class="fa-solid fa-wrench"></i></span> MecániGO
+            </div>
+            <div class="flex flex-wrap justify-center gap-6">
+                <a href="privacidad.html" class="hover:text-white transition">Aviso de Privacidad</a>
+                <a href="terminos.html" class="hover:text-white transition">Términos y Condiciones</a>
+                <a href="mailto:soporte@mecanicogo.com" class="hover:text-white transition">Soporte</a>
+            </div>
+            <div>
+                © 2026 MecániGO. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
