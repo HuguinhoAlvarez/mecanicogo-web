@@ -117,7 +117,17 @@
             </div>
         </div>
     </section>
-
+<!-- Talleres Disponibles en Vivo -->
+<section id="talleres-disponibles" class="py-16 px-4 max-w-6xl mx-auto">
+  <div class="text-center mb-12">
+    <h2 class="text-3xl font-bold text-white">Talleres y Mecánicos Disponibles</h2>
+    <p class="text-slate-400 mt-2">Contáctalos directo por WhatsApp para asistencia inmediata</p>
+  </div>
+  
+  <div id="lista-talleres" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <p class="text-slate-400 col-span-full text-center">Cargando talleres...</p>
+  </div>
+</section>
     <!-- Sección Mecánicos -->
     <section id="mecanicos" class="py-20 px-4">
         <div class="max-w-5xl mx-auto bg-gradient-to-br from-slate-900 to-slate-800 border border-slate-700 rounded-3xl p-8 sm:p-12 flex flex-col md:flex-row items-center justify-between gap-8">
@@ -131,31 +141,237 @@
                     <li><i class="fa-solid fa-check text-amber-400 mr-2"></i> Construye tu reputación con reseñas verificadas</li>
                 </ul>
             </div>
-            <div class="w-full md:w-auto flex flex-col gap-3">
-                <a href="mailto:contacto@mecanicogo.com" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-8 py-4 rounded-xl text-center transition">
-                    Registrarme como Mecánico
-                </a>
-                <span class="text-xs text-center text-slate-400">Escríbenos a contacto@mecanicogo.com</span>
-            </div>
-        </div>
-    </section>
+<form id="form-registro-mecanico" class="w-full md:w-96 bg-slate-900/90 p-6 rounded-2xl border border-slate-800 space-y-4">
+      <h3 class="text-lg font-bold text-white">Registra tu Taller</h3>
+      
+      <div>
+        <label class="block text-xs text-slate-400 mb-1">Nombre del Taller o Mecánico</label>
+        <input type="text" id="input-nombre" required placeholder="Ej. Taller Los Amigos"
+          class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:border-amber-500 focus:outline-none">
+      </div>
 
-    <!-- Footer -->
-    <footer class="border-t border-slate-800 py-12 px-4 text-sm text-slate-400">
-        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-6">
-            <div class="flex items-center gap-2 font-bold text-white text-lg">
-                <span class="text-amber-500"><i class="fa-solid fa-wrench"></i></span> MecániGO
-            </div>
-            <div class="flex flex-wrap justify-center gap-6">
-                <a href="privacidad.html" class="hover:text-white transition">Aviso de Privacidad</a>
-                <a href="terminos.html" class="hover:text-white transition">Términos y Condiciones</a>
-                <a href="mailto:soporte@mecanicogo.com" class="hover:text-white transition">Soporte</a>
-            </div>
-            <div>
-                © 2026 MecániGO. Todos los derechos reservados.
-            </div>
-        </div>
-    </footer>
+      <div>
+        <label class="block text-xs text-slate-400 mb-1">WhatsApp / Teléfono (10 dígitos)</label>
+        <input type="tel" id="input-telefono" required placeholder="Ej. 3312345678"
+          class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:border-amber-500 focus:outline-none">
+      </div>
+<div class="mb-3">
+  <span class="block text-xs text-slate-400 mb-2">Selección rápida</span>
+  <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+    <button type="button" data-especialidad="Mecánica general"
+      class="btn-especialidad px-3 py-2 rounded-xl bg-slate-800 hover:bg-amber-500 hover:text-slate-950 text-xs font-medium text-white border border-slate-700 transition">
+      Mecánica
+    </button>
+    <button type="button" data-especialidad="Servicio de grúa"
+      class="btn-especialidad px-3 py-2 rounded-xl bg-slate-800 hover:bg-amber-500 hover:text-slate-950 text-xs font-medium text-white border border-slate-700 transition">
+      Grúa
+    </button>
+    <button type="button" data-especialidad="Cerrajería automotriz"
+      class="btn-especialidad px-3 py-2 rounded-xl bg-amber-500/20 hover:bg-amber-500 hover:text-slate-950 text-xs font-semibold text-amber-300 border border-amber-500/50 transition">
+      🔑 Cerrajero
+    </button><button type="button" data-especialidad="Eléctrico y baterías"
+    class="btn-especialidad px-3 py-2 rounded-xl bg-slate-800/80 border border-slate-700 text-xs font-medium text-slate-300 hover:border-orange-500 transition">
+    ⚡ Eléctrico
+</button>
+<button type="button" data-especialidad="Llantera / Vulcanizadora"
+    class="btn-especialidad px-3 py-2 rounded-xl bg-slate-800/80 border border-slate-700 text-xs font-medium text-slate-300 hover:border-orange-500 transition">
+    🛞 Llantero
+</button>
+  </div>
+</div>
+      <div>
+        <label class="block text-xs text-slate-400 mb-1">Especialidad principal</label>
+        <select id="input-especialidad"
+          class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:border-amber-500 focus:outline-none">
+          <option value="Mecánica general">Mecánica general</option>
+          <option value="Eléctrico y baterías">Eléctrico y baterías</option>
+          <option value="Llantera / Vulcanizadora">Llantera / Vulcanizadora</option>
+          <option value="Servicio de grúa">Servicio de grúa</option>
+          <option value="Cerrajería automotriz">Cerrajería automotriz</option>
+        </select>
+      </div>
 
+      <div>
+        <label class="block text-xs text-slate-400 mb-1">Colonia o Zona de cobertura</label>
+        <input type="text" id="input-zona" required placeholder="Ej. Chapultepec / Centro GDL"
+          class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:border-amber-500 focus:outline-none">
+      </div>
+
+      <label class="flex items-center gap-2 text-sm text-slate-300 cursor-pointer pt-1">
+        <input type="checkbox" id="input-24h" class="w-4 h-4 accent-amber-500 rounded">
+        <span>Atención de emergencias 24 horas</span>
+      </label>
+     <!-- SECCIÓN OBLIGATORIA: TABULADOR, COMISIÓN 85/15 Y CLABE -->
+<div class="mt-4 p-4 rounded-xl bg-slate-950 border border-slate-800 space-y-4">
+  <div class="flex items-center justify-between">
+    <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">
+      Reglas de Cobro y Depósitos
+    </span>
+    <span class="text-xs bg-emerald-500/10 text-emerald-400 px-2 py-0.5 rounded-md font-semibold">
+      85% Taller / 15% App
+    </span>
+  </div>
+
+  <!-- Resumen 85 / 15 -->
+  <div class="grid grid-cols-2 gap-2 text-center">
+    <div class="p-2.5 rounded-lg bg-emerald-950/50 border border-emerald-800/60">
+      <p class="text-xl font-extrabold text-emerald-400">85%</p>
+      <p class="text-xs text-slate-300 font-semibold">Para tu Taller</p>
+      <p class="text-[11px] text-slate-400">De mano de obra</p>
+    </div>
+    <div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800">
+      <p class="text-xl font-extrabold text-slate-200">15%</p>
+      <p class="text-xs text-slate-300 font-semibold">MecániGO</p>
+      <p class="text-[11px] text-slate-400">0% en refacciones</p>
+    </div>
+  </div>
+
+  <ul class="text-xs text-slate-400 space-y-1 leading-relaxed">
+    <li>• <strong class="text-slate-200">Refacciones al 100%:</strong> Piezas o baterías son 100% ganancia tuya.</li>
+    <li>• <strong class="text-slate-200">Pagos con tarjeta (Clip):</strong> El cliente paga con link (+3.7% cargo digital) y recibes tu <strong class="text-emerald-400">85% cada viernes</strong> vía SPEI.</li>
+    <li>• <strong class="text-slate-200">Pagos en efectivo:</strong> El 15% de comisión se descuenta de tu corte del viernes.</li>
+  </ul>
+
+  <!-- Tabulador sugerido -->
+  <div class="pt-2 border-t border-slate-800">
+    <p class="text-xs font-bold text-slate-200 mb-2">Tabulador Sugerido (Mano de Obra):</p>
+    <div class="space-y-1.5 text-xs">
+      <div class="flex justify-between text-slate-400">
+        <span>Paso de corriente / Cambio llanta</span>
+        <span class="text-slate-200 font-semibold">$250 – $400</span>
+      </div>
+      <div class="flex justify-between text-slate-400">
+        <span>Apertura de auto (Cerrajería)</span>
+        <span class="text-slate-200 font-semibold">$350 – $600</span>
+      </div>
+      <div class="flex justify-between text-slate-400">
+        <span>Diagnóstico con escáner</span>
+        <span class="text-slate-200 font-semibold">$350 – $550</span>
+      </div>
+      <div class="flex justify-between text-slate-400">
+        <span>Cambio batería / banda / marcha</span>
+        <span class="text-slate-200 font-semibold">$400 – $800</span>
+      </div>
+      <div class="flex justify-between text-slate-400">
+        <span>Llave con chip / programación</span>
+        <span class="text-slate-200 font-semibold">$900 – $1,800+</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Datos bancarios (CLABE) -->
+  <div class="pt-2 border-t border-slate-800 space-y-3">
+    <p class="text-xs font-bold text-slate-200">Cuenta para tus depósitos de los viernes:</p>
+
+    <div>
+      <label class="block text-xs text-slate-400 mb-1">CLABE Interbancaria (18 dígitos) *</label>
+      <input
+        type="text"
+        id="input-clabe"
+        maxlength="18"
+        inputmode="numeric"
+        required
+        placeholder="012345678901234567"
+        oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+        class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm"
+      />
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+      <div>
+        <label class="block text-xs text-slate-400 mb-1">Banco *</label>
+        <input
+          type="text"
+          id="input-banco"
+          required
+          placeholder="Ej. BBVA, Banorte, Nu..."
+          class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm"
+        />
+      </div>
+      <div>
+        <label class="block text-xs text-slate-400 mb-1">Titular de la cuenta *</label>
+        <input
+          type="text"
+          id="input-titular"
+          required
+          placeholder="Nombre completo"
+          class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm"
+        />
+      </div>
+    </div>
+  </div>
+<!-- Domicilio del taller o base -->
+<div class="pt-1">
+  <label for="input-domicilio" class="block text-xs font-medium text-slate-300 mb-1.5">
+    Domicilio del taller o base (Calle, número y colonia) *
+  </label>
+  <input
+    type="text"
+    id="input-domicilio"
+    required
+    placeholder="Ej. Av. Vallarta 1450, Col. Americana"
+    class="w-full px-3.5 py-2.5 bg-slate-900/80 border border-slate-700 rounded-xl text-sm text-white placeholder-slate-500 focus:outline-none focus:border-amber-500"
+  />
+</div>
+
+<!-- Foto de INE -->
+<div class="pt-1">
+  <label for="input-ine" class="block text-xs font-medium text-slate-300 mb-1.5">
+    Foto de tu INE (frente legible) *
+  </label>
+  <input
+    type="file"
+    id="input-ine"
+    accept="image/*"
+    required
+    class="w-full text-xs text-slate-300 file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-emerald-500 file:text-slate-950 hover:file:bg-emerald-400 cursor-pointer bg-slate-900/80 border border-slate-700 rounded-xl p-2"
+  />
+  <p class="text-[11px] text-slate-400 mt-1">
+    Solo para validar identidad antes de activar tu cuenta.
+  </p>
+</div>
+  <!-- Checkbox obligatorio -->
+  <label class="flex items-start gap-2.5 pt-2 cursor-pointer">
+    <input
+      type="checkbox"
+      id="check-acepto-acuerdo"
+      required
+      class="mt-1 w-4 h-4 rounded accent-emerald-500"
+    />
+    <span class="text-xs text-slate-300 leading-relaxed">
+      He leído y acepto los <a href="terminos.html" target="_blank" class="text-emerald-400 underline font-semibold">Términos y Acuerdo de Afiliación de MecániGO</a>, la comisión del 15% sobre mano de obra y las reglas de cotización justa.
+    </span>
+  </label>
+</div>
+
+      <button type="submit" id="btn-registrar"
+        class="w-full py-3 px-4 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm transition cursor-pointer">
+        Registrarme ahora
+      </button>
+      
+      <p id="mensaje-registro" class="text-xs text-center hidden"></p>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="border-t border-slate-900 py-10 px-4 text-slate-500 text-sm">
+  <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+    <div class="flex flex-wrap justify-center gap-6">
+      <a href="privacidad.html" class="hover:text-white transition">Aviso de Privacidad</a>
+      <a href="terminos.html" class="hover:text-white transition">Términos y Condiciones</a>
+      <a href="mailto:soporte@mecanicogo.com" class="hover:text-white transition">soporte@mecanicogo.com</a>
+    </div>
+    <div>
+      © 2026 MecániGO. Todos los derechos reservados.
+    </div>
+  </div>
+</footer>
+<script type="module" src="./app.js"></script>
+<a href="#top"
+
+  class="fixed bottom-5 right-5 z-50 px-4 py-3 rounded-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold text-sm shadow-lg transition">
+  ↑ Regresar al inicio
+</a>
 </body>
 </html>
